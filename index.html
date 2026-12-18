@@ -1,0 +1,301 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#0047AB">
+  <meta name="description" content="BrightPath Academy Abuja — Creche, Nursery, Primary and Secondary education in Gwarinpa. Where Bright Futures Begin.">
+  <title>BrightPath Academy Abuja | Where Bright Futures Begin</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;500;600;700;800;900&family=Poppins:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+  <style>
+    :root{--blue:#0047AB;--blue2:#0c62d5;--yellow:#FFC107;--green:#00A651;--orange:#FF6B00;--ink:#17243a;--muted:#66758b;--pale:#f4f8ff;--line:#e6edf7;--white:#fff;--shadow:0 18px 55px rgba(18,55,105,.12);--radius:22px}
+    *{box-sizing:border-box;margin:0;padding:0}
+    html{scroll-behavior:smooth;scroll-padding-top:92px}
+    body{font-family:'Nunito',sans-serif;color:var(--ink);background:#fff;line-height:1.65;overflow-x:hidden}
+    img{display:block;width:100%;object-fit:cover}
+    a{text-decoration:none;color:inherit}
+    button,input,select{font:inherit}
+    .container{width:min(1160px,calc(100% - 40px));margin:auto}
+    .topbar{background:var(--blue);color:#fff;font-size:13px;font-weight:800}
+    .topbar .container{min-height:39px;display:flex;align-items:center;justify-content:space-between;gap:12px}
+    .topbar strong{color:var(--yellow)}
+    .topbar a{white-space:nowrap}
+    .navbar{height:82px;position:sticky;top:0;z-index:1000;background:rgba(255,255,255,.96);backdrop-filter:blur(14px);border-bottom:1px solid rgba(0,71,171,.08)}
+    .nav-inner{height:100%;display:flex;align-items:center;justify-content:space-between;gap:22px}
+    .brand{display:flex;align-items:center;gap:10px;font-family:Poppins,sans-serif;font-size:18px;font-weight:900;color:var(--blue);line-height:1.1}
+    .brand-mark{width:43px;height:43px;border-radius:14px;background:var(--yellow);display:grid;place-items:center;font-size:25px;box-shadow:0 7px 18px rgba(255,193,7,.28)}
+    .brand small{display:block;font:800 9px Nunito,sans-serif;letter-spacing:2px;color:#8290a5;margin-top:4px}
+    .nav-links{display:flex;align-items:center;gap:23px;font-size:13px;font-weight:900;color:#35445b}
+    .nav-links a:hover{color:var(--blue)}
+    .btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;border:0;border-radius:12px;padding:13px 21px;font-weight:900;cursor:pointer;transition:.25s;box-shadow:0 8px 18px rgba(0,0,0,.08)}
+    .btn:hover{transform:translateY(-3px);filter:brightness(1.03)}
+    .btn-yellow{background:var(--yellow);color:#17243a}
+    .btn-orange{background:var(--orange);color:#fff}
+    .btn-blue{background:var(--blue);color:#fff}
+    .btn-outline{border:2px solid rgba(255,255,255,.8);color:#fff;background:transparent}
+    .menu-toggle{display:none;border:0;background:var(--pale);color:var(--blue);font-size:25px;width:44px;height:44px;border-radius:12px;cursor:pointer}
+    .hero{position:relative;isolation:isolate;min-height:650px;display:flex;align-items:center;overflow:hidden;background:linear-gradient(90deg,rgba(0,33,82,.94) 0%,rgba(0,48,112,.82) 48%,rgba(0,50,110,.2) 100%),url('https://images.unsplash.com/photo-1503676260728-1c00da094a0b?auto=format&fit=crop&w=2000&q=88') center/cover}
+    .hero:after{content:"";position:absolute;z-index:-1;inset:auto -5% -110px;height:180px;background:#fff;border-radius:50% 50% 0 0/50% 50% 0 0}
+    .hero-content{max-width:720px;padding:85px 0 120px;color:#fff}
+    .eyebrow{display:inline-flex;align-items:center;gap:8px;padding:8px 13px;border-radius:99px;background:rgba(255,193,7,.17);border:1px solid rgba(255,193,7,.45);color:#ffe28a;font-size:12px;font-weight:900;letter-spacing:1.1px;text-transform:uppercase}
+    h1,h2,h3{font-family:Poppins,sans-serif;line-height:1.15}
+    .hero h1{font-size:clamp(42px,6vw,72px);font-weight:900;letter-spacing:-2px;margin:22px 0 18px}
+    .hero h1 span{color:var(--yellow)}
+    .hero p{font-size:17px;max-width:650px;color:rgba(255,255,255,.9);font-weight:700}
+    .hero-actions{display:flex;gap:13px;flex-wrap:wrap;margin-top:30px}
+    .hero-badges{display:flex;gap:12px;flex-wrap:wrap;margin-top:36px}
+    .hero-badge{display:flex;align-items:center;gap:9px;background:rgba(255,255,255,.95);color:var(--ink);padding:11px 15px;border-radius:14px;font-size:12px;font-weight:900;box-shadow:0 10px 30px rgba(0,0,0,.15)}
+    .hero-badge b{font-size:19px}
+    .stats{position:relative;z-index:2;margin-top:-30px}
+    .stats-grid{display:grid;grid-template-columns:repeat(4,1fr);background:#fff;border-radius:20px;box-shadow:var(--shadow);padding:26px 15px}
+    .stat{text-align:center;padding:8px 12px;border-right:1px solid var(--line)}
+    .stat:last-child{border:0}
+    .stat strong{display:block;font:900 clamp(25px,3vw,34px) Poppins;color:var(--blue)}
+    .stat span{font-size:12px;font-weight:900;color:var(--muted)}
+    section{padding:88px 0}
+    .section-head{text-align:center;max-width:720px;margin:0 auto 42px}
+    .kicker{color:var(--green);font-size:12px;font-weight:900;letter-spacing:2px;text-transform:uppercase}
+    .section-head h2{font-size:clamp(29px,4vw,43px);color:var(--blue);margin:10px 0 13px;font-weight:900}
+    .section-head p{color:var(--muted);font-weight:700}
+    .why-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:18px}
+    .why-card{padding:27px 22px;border:1px solid var(--line);border-radius:20px;background:#fff;box-shadow:0 9px 30px rgba(20,55,100,.05);transition:.25s}
+    .why-card:hover,.class-card:hover,.facility:hover{transform:translateY(-6px);box-shadow:var(--shadow)}
+    .why-icon{width:55px;height:55px;border-radius:17px;display:grid;place-items:center;font-size:26px;background:#fff4c9;margin-bottom:18px}
+    .why-card:nth-child(2) .why-icon{background:#e2f4ff}.why-card:nth-child(3) .why-icon{background:#e1f8ec}.why-card:nth-child(4) .why-icon{background:#fff0e5}
+    .why-card h3{font-size:17px;color:var(--blue);margin-bottom:9px}
+    .why-card p{font-size:13px;color:var(--muted);font-weight:700}
+    .classes-section{background:var(--pale)}
+    .classes-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
+    .class-card{overflow:hidden;border-radius:21px;background:#fff;border:1px solid var(--line);box-shadow:0 8px 25px rgba(20,55,100,.05);transition:.25s}
+    .class-card img{height:205px;transition:.4s}
+    .class-card:hover img{transform:scale(1.04)}
+    .class-image{overflow:hidden;position:relative}
+    .age-tag{position:absolute;left:15px;bottom:14px;background:var(--yellow);color:#17243a;border-radius:9px;padding:6px 11px;font-size:11px;font-weight:1000}
+    .class-body{padding:21px}
+    .class-body h3{font-size:19px;color:var(--blue);margin-bottom:5px}
+    .class-body p{color:var(--muted);font-size:13px;font-weight:800}
+    .fee-row{display:flex;align-items:center;justify-content:space-between;gap:10px;margin:18px 0}
+    .fee{font:900 18px Poppins;color:var(--green)}
+    .per-term{font-size:10px;color:var(--muted);font-weight:900}
+    .class-body .btn{width:100%;padding:11px}
+    .admissions{background:linear-gradient(135deg,#00377f,#075ac2);color:#fff;position:relative;overflow:hidden}
+    .admissions:before{content:"";position:absolute;width:400px;height:400px;border:65px solid rgba(255,255,255,.05);border-radius:50%;right:-120px;top:-180px}
+    .admissions .section-head h2{color:#fff}.admissions .section-head p{color:rgba(255,255,255,.78)}.admissions .kicker{color:var(--yellow)}
+    .steps{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin-bottom:38px;position:relative}
+    .step{padding:22px;background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.18);border-radius:18px}
+    .step-num{width:38px;height:38px;display:grid;place-items:center;background:var(--yellow);color:var(--ink);border-radius:12px;font-weight:1000;margin-bottom:13px}
+    .step h3{font-size:16px;margin-bottom:6px}.step p{font-size:13px;color:rgba(255,255,255,.76);font-weight:700}
+    .admission-form{max-width:850px;margin:auto;background:#fff;color:var(--ink);border-radius:23px;padding:30px;box-shadow:0 18px 50px rgba(0,0,0,.15)}
+    .admission-form h3{font-size:22px;color:var(--blue);margin-bottom:7px}.admission-form>p{font-size:13px;color:var(--muted);font-weight:700;margin-bottom:22px}
+    .form-grid{display:grid;grid-template-columns:1fr 1fr;gap:15px}
+    .field label{display:block;font-size:12px;font-weight:1000;color:#35445b;margin-bottom:6px}
+    .field input,.field select{width:100%;border:1px solid #dce5f1;background:#fbfdff;border-radius:11px;padding:13px 14px;outline:none;color:var(--ink)}
+    .field input:focus,.field select:focus{border-color:var(--blue);box-shadow:0 0 0 3px rgba(0,71,171,.1)}
+    .form-submit{width:100%;margin-top:18px}
+    .facilities-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:17px}
+    .facility{position:relative;overflow:hidden;border-radius:18px;min-height:230px;box-shadow:0 8px 24px rgba(20,55,100,.08);transition:.25s}
+    .facility img{height:100%;min-height:230px;position:absolute;inset:0;transition:.4s}
+    .facility:hover img{transform:scale(1.06)}
+    .facility:after{content:"";position:absolute;inset:30% 0 0;background:linear-gradient(transparent,rgba(0,24,60,.88))}
+    .facility span{position:absolute;z-index:2;bottom:17px;left:19px;color:#fff;font:800 17px Poppins}
+    .testimonials{background:#fff9e9}
+    .reviews{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+    .review{background:#fff;border-radius:20px;padding:25px;box-shadow:0 9px 25px rgba(70,55,15,.06)}
+    .stars{color:#f2ad00;letter-spacing:3px;font-size:17px}
+    .review p{font-size:14px;color:#526176;font-weight:700;margin:14px 0 20px}
+    .review strong{display:block;color:var(--blue);font-weight:1000}.review small{color:#8a96a7;font-weight:800}
+    .contact-grid{display:grid;grid-template-columns:.9fr 1.1fr;gap:30px;align-items:stretch}
+    .contact-info{padding:30px;border-radius:22px;background:var(--blue);color:#fff}
+    .contact-info h2{font-size:29px;margin-bottom:10px}.contact-info>p{color:rgba(255,255,255,.75);font-weight:700;margin-bottom:23px}
+    .contact-line{display:flex;gap:13px;margin:17px 0;align-items:flex-start}
+    .contact-line b{display:block;font-size:13px}.contact-line span{font-size:13px;color:rgba(255,255,255,.78);font-weight:700}
+    .contact-line i{font-style:normal;background:rgba(255,255,255,.13);width:38px;height:38px;border-radius:12px;display:grid;place-items:center;flex-shrink:0}
+    .map-wrap{min-height:430px;border-radius:22px;overflow:hidden;border:1px solid var(--line);box-shadow:var(--shadow)}
+    .map-wrap iframe{width:100%;height:100%;min-height:430px;border:0}
+    footer{background:#061b3b;color:#fff;padding:52px 0 20px}
+    .footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:30px;padding-bottom:35px}
+    footer .brand{color:#fff;margin-bottom:15px}footer .brand small{color:#a9bad3}
+    footer p,footer a{font-size:13px;color:#b7c7dd;font-weight:700}
+    footer h3{font-size:14px;margin-bottom:15px;color:var(--yellow)}
+    footer .footer-links{display:grid;gap:9px}
+    footer a:hover{color:var(--yellow)}
+    .copyright{border-top:1px solid rgba(255,255,255,.12);padding-top:18px;text-align:center;color:#9eb0c9;font-size:12px;font-weight:700}
+    .whatsapp-float{position:fixed;right:22px;bottom:22px;z-index:1200;width:62px;height:62px;border-radius:50%;background:#25D366;display:grid;place-items:center;box-shadow:0 8px 25px rgba(0,0,0,.25);transition:.2s;border:3px solid #fff}
+    .whatsapp-float:hover{transform:scale(1.08)}
+    .whatsapp-float svg{width:34px;height:34px;fill:#fff}
+    .mobile-apply{display:none}
+    @media(max-width:1000px){.nav-links{gap:13px;font-size:12px}.why-grid{grid-template-columns:repeat(2,1fr)}.footer-grid{grid-template-columns:repeat(2,1fr)}}
+    @media(max-width:760px){
+      .container{width:min(100% - 30px,600px)}.topbar .container{justify-content:center;text-align:center;min-height:40px}.topbar .top-phone{display:none}
+      .navbar{height:72px}.brand{font-size:16px}.brand-mark{width:39px;height:39px}.menu-toggle{display:block}
+      .nav-links{display:none;position:absolute;left:0;right:0;top:72px;background:#fff;padding:17px 22px 24px;box-shadow:0 18px 25px rgba(0,30,70,.12);align-items:stretch;gap:0;flex-direction:column}
+      .nav-links.open{display:flex}.nav-links a{padding:12px 4px;border-bottom:1px solid var(--line);font-size:14px}.nav-links .btn{margin-top:13px;border:0}
+      .hero{min-height:690px;background-position:58% center}.hero:before{content:"";position:absolute;inset:0;background:rgba(0,34,82,.32);z-index:-1}.hero-content{padding:72px 0 120px}.hero h1{font-size:clamp(42px,12vw,58px);letter-spacing:-1.5px}.hero p{font-size:15px}.hero-actions .btn{width:100%}.hero-badges{gap:8px}.hero-badge{font-size:10px;padding:9px 10px}
+      .stats-grid{grid-template-columns:repeat(2,1fr);padding:15px 8px}.stat:nth-child(2){border-right:0}.stat:nth-child(-n+2){border-bottom:1px solid var(--line);padding-bottom:17px}.stat:nth-child(n+3){padding-top:17px}
+      section{padding:68px 0}.section-head{margin-bottom:30px}.why-grid{gap:12px}.why-card{padding:20px 16px}.why-card h3{font-size:15px}
+      .classes-grid{grid-template-columns:1fr;gap:16px}.class-card{display:grid;grid-template-columns:38% 62%}.class-card img{height:100%;min-height:220px}.class-body{padding:16px 14px}.class-body h3{font-size:16px}.fee{font-size:15px}.class-body .btn{font-size:12px;padding:10px}
+      .steps{grid-template-columns:1fr;gap:11px}.step{display:flex;gap:13px;align-items:flex-start}.step-num{flex-shrink:0;margin:0}.admission-form{padding:22px 17px}.form-grid{grid-template-columns:1fr;gap:12px}
+      .facilities-grid{grid-template-columns:repeat(2,1fr);gap:11px}.facility,.facility img{min-height:160px}.facility span{font-size:13px;left:12px;bottom:12px}
+      .reviews{grid-template-columns:1fr}.contact-grid{grid-template-columns:1fr}.map-wrap,.map-wrap iframe{min-height:330px}
+      .footer-grid{grid-template-columns:1fr 1fr;gap:25px 18px}.footer-grid>div:first-child{grid-column:1/-1}
+      .whatsapp-float{width:57px;height:57px;right:15px;bottom:15px}
+    }
+    @media(max-width:390px){.class-card{grid-template-columns:1fr}.class-card img{height:175px;min-height:0}.facilities-grid{grid-template-columns:1fr}.footer-grid{grid-template-columns:1fr}.footer-grid>div:first-child{grid-column:auto}}
+  </style>
+</head>
+<body>
+  <div class="topbar"><div class="container"><span>🎓 <strong>Admissions Open for 2026/2027 Session!</strong> Creche to SS3</span><a class="top-phone" href="tel:+2347049365202">☎ +234 704 936 5202</a></div></div>
+  <header class="navbar">
+    <div class="container nav-inner">
+      <a class="brand" href="#home"><span class="brand-mark">🎓</span><span>BrightPath Academy<small>ABUJA · LEARN · GROW · SHINE</small></span></a>
+      <button class="menu-toggle" id="menuToggle" aria-label="Open navigation" aria-expanded="false">☰</button>
+      <nav class="nav-links" id="navLinks">
+        <a href="#home">Home</a><a href="#about">About</a><a href="#classes">Classes</a><a href="#admissions">Admissions</a><a href="#fees">Fees</a><a href="#gallery">Gallery</a><a href="#contact">Contact</a>
+        <a class="btn btn-yellow" href="#admissions">Apply Now ↗</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero" id="home">
+      <div class="container"><div class="hero-content">
+        <span class="eyebrow">✨ A brighter way to learn</span>
+        <h1>Where <span>Bright Futures</span> Begin</h1>
+        <p>Creche, Nursery, Primary &amp; Secondary. Montessori + Nigerian &amp; British Curriculum. A safe, smart and God-fearing school in Gwarinpa, Abuja.</p>
+        <div class="hero-actions"><a class="btn btn-orange" href="#admissions">Apply For Admission <span>→</span></a><a class="btn btn-outline" href="#gallery">▶ Take A Virtual Tour</a></div>
+        <div class="hero-badges"><div class="hero-badge"><b>🏆</b> 100% WAEC Pass*</div><div class="hero-badge"><b>👩‍🏫</b> Small Classes</div><div class="hero-badge"><b>🚌</b> School Bus Available</div></div>
+      </div></div>
+    </section>
+
+    <div class="stats"><div class="container"><div class="stats-grid">
+      <div class="stat"><strong>800+</strong><span>Happy Students*</span></div><div class="stat"><strong>45</strong><span>Expert Teachers*</span></div><div class="stat"><strong>12 Years</strong><span>Growing in Abuja*</span></div><div class="stat"><strong>100%</strong><span>WAEC &amp; JAMB Pass*</span></div>
+    </div></div></div>
+
+    <section id="about"><div class="container">
+      <div class="section-head"><span class="kicker">The BrightPath Difference</span><h2>A place to belong. A place to become.</h2><p>We nurture confident learners through caring guidance, purposeful teaching and opportunities to discover their unique strengths.</p></div>
+      <div class="why-grid">
+        <article class="why-card"><div class="why-icon">👥</div><h3>Small Class Size</h3><p>Personal attention and room to thrive, with a target maximum of 20 learners per class.</p></article>
+        <article class="why-card"><div class="why-icon">📚</div><h3>Qualified Teachers</h3><p>Passionate educators who make learning engaging, practical and meaningful.</p></article>
+        <article class="why-card"><div class="why-icon">🛡️</div><h3>Safe &amp; Secure Campus</h3><p>A caring school environment with supervised access and security systems.</p></article>
+        <article class="why-card"><div class="why-icon">🚌</div><h3>School Bus Service</h3><p>Convenient transport options for families across Abuja. Routes confirmed on enquiry.</p></article>
+      </div>
+    </div></section>
+
+    <section class="classes-section" id="classes"><div class="container">
+      <div class="section-head" id="fees"><span class="kicker">Learning for every stage</span><h2>Find the right class for your child</h2><p>From first discoveries to senior school ambitions, every step is designed to build a strong foundation.</p></div>
+      <div class="classes-grid">
+        <article class="class-card"><div class="class-image"><img src="https://images.unsplash.com/photo-1503454537195-1dcabb73ffb9?auto=format&fit=crop&w=800&q=85" alt="Young child learning with a teacher" loading="lazy"><span class="age-tag">6 months – 2 years</span></div><div class="class-body"><h3>Creche</h3><p>Warm, attentive care and early sensory discovery.</p><div class="fee-row"><span class="fee">₦250,000</span><span class="per-term">PER TERM</span></div><button class="btn btn-orange" onclick="enquireClass('Creche','₦250,000 per term')">Enquire on WhatsApp</button></div></article>
+        <article class="class-card"><div class="class-image"><img src="https://images.unsplash.com/photo-1564429238817-393bd4286b2d?auto=format&fit=crop&w=800&q=85" alt="Nursery children learning together" loading="lazy"><span class="age-tag">2 – 5 years</span></div><div class="class-body"><h3>Nursery</h3><p>Play-based learning, language, numbers and confidence.</p><div class="fee-row"><span class="fee">₦300,000</span><span class="per-term">PER TERM</span></div><button class="btn btn-orange" onclick="enquireClass('Nursery','₦300,000 per term')">Enquire on WhatsApp</button></div></article>
+        <article class="class-card"><div class="class-image"><img src="https://images.unsplash.com/photo-1509062522246-3755977927d7?auto=format&fit=crop&w=800&q=85" alt="Primary school classroom" loading="lazy"><span class="age-tag">6 – 11 years</span></div><div class="class-body"><h3>Primary</h3><p>Strong foundations in literacy, numeracy, creativity and life skills.</p><div class="fee-row"><span class="fee">₦380,000</span><span class="per-term">PER TERM</span></div><button class="btn btn-orange" onclick="enquireClass('Primary','₦380,000 per term')">Enquire on WhatsApp</button></div></article>
+        <article class="class-card"><div class="class-image"><img src="https://images.unsplash.com/photo-1427504494785-3a9ca7044f45?auto=format&fit=crop&w=800&q=85" alt="Junior secondary students in class" loading="lazy"><span class="age-tag">11 – 14 years</span></div><div class="class-body"><h3>Junior Secondary (JSS1–JSS3)</h3><p>Exploration, academic growth and preparation for senior school.</p><div class="fee-row"><span class="fee">₦450,000</span><span class="per-term">PER TERM</span></div><button class="btn btn-orange" onclick="enquireClass('Junior Secondary JSS1–JSS3','₦450,000 per term')">Enquire on WhatsApp</button></div></article>
+        <article class="class-card"><div class="class-image"><img src="https://images.unsplash.com/photo-1588072432836-e10032774350?auto=format&fit=crop&w=800&q=85" alt="Senior students studying science" loading="lazy"><span class="age-tag">14 – 17 years</span></div><div class="class-body"><h3>Senior Secondary – Science</h3><p>SSS1–SSS3 science pathway with practical learning.</p><div class="fee-row"><span class="fee">₦550,000</span><span class="per-term">PER TERM</span></div><button class="btn btn-orange" onclick="enquireClass('Senior Secondary SSS1–SSS3 Science','₦550,000 per term')">Enquire on WhatsApp</button></div></article>
+        <article class="class-card"><div class="class-image"><img src="https://images.unsplash.com/photo-1529390079861-591de354faf5?auto=format&fit=crop&w=800&q=85" alt="Senior secondary students working together" loading="lazy"><span class="age-tag">14 – 17 years</span></div><div class="class-body"><h3>Senior Secondary – Art &amp; Commercial</h3><p>SSS1–SSS3 pathways for creative and business-minded learners.</p><div class="fee-row"><span class="fee">₦520,000</span><span class="per-term">PER TERM</span></div><button class="btn btn-orange" onclick="enquireClass('Senior Secondary SSS1–SSS3 Art & Commercial','₦520,000 per term')">Enquire on WhatsApp</button></div></article>
+      </div>
+    </div></section>
+
+    <section class="admissions" id="admissions"><div class="container">
+      <div class="section-head"><span class="kicker">Your child’s next chapter</span><h2>Admission is simple</h2><p>Our admissions team is ready to guide you through every step.</p></div>
+      <div class="steps">
+        <div class="step"><div class="step-num">1</div><div><h3>Fill the WhatsApp Form</h3><p>Share your details and the class you are interested in.</p></div></div>
+        <div class="step"><div class="step-num">2</div><div><h3>Book a School Tour / Entrance Exam</h3><p>Meet our team, explore the campus and learn about the process.</p></div></div>
+        <div class="step"><div class="step-num">3</div><div><h3>Receive Your Admission Letter</h3><p>Complete the required steps and get ready for a bright start.</p></div></div>
+      </div>
+      <form class="admission-form" id="admissionForm">
+        <h3>Start an admission enquiry</h3><p>Complete the details below. Your WhatsApp app will open with your enquiry ready to send.</p>
+        <div class="form-grid">
+          <div class="field"><label for="parentName">Parent / Guardian Name *</label><input id="parentName" name="parentName" required placeholder="Your full name"></div>
+          <div class="field"><label for="childName">Child’s Name *</label><input id="childName" name="childName" required placeholder="Child's full name"></div>
+          <div class="field"><label for="classWanted">Class Wanted *</label><select id="classWanted" name="classWanted" required><option value="">Select a class</option><option>Creche</option><option>Nursery</option><option>Primary</option><option>Junior Secondary JSS1–JSS3</option><option>Senior Secondary SSS1–SSS3 Science</option><option>Senior Secondary SSS1–SSS3 Art & Commercial</option></select></div>
+          <div class="field"><label for="parentPhone">Phone Number *</label><input id="parentPhone" name="parentPhone" type="tel" required placeholder="+234..." pattern="[0-9+() -]{7,20}"></div>
+        </div>
+        <button class="btn btn-orange form-submit" type="submit">Send Admission Enquiry on WhatsApp ↗</button>
+      </form>
+    </div></section>
+
+    <section id="gallery"><div class="container">
+      <div class="section-head"><span class="kicker">Explore BrightPath</span><h2>Spaces that inspire discovery</h2><p>A glimpse of the learning spaces and activities that help children grow every day.</p></div>
+      <div class="facilities-grid">
+        <div class="facility"><img src="https://images.unsplash.com/photo-1509062522246-3755977927d7?auto=format&fit=crop&w=900&q=85" alt="Bright classroom" loading="lazy"><span>📚 Classrooms</span></div>
+        <div class="facility"><img src="https://images.unsplash.com/photo-1581092921461-eab62e97a780?auto=format&fit=crop&w=900&q=85" alt="Science laboratory" loading="lazy"><span>🧪 Science Lab</span></div>
+        <div class="facility"><img src="https://images.unsplash.com/photo-1516321318423-f06f85e504b3?auto=format&fit=crop&w=900&q=85" alt="Computer learning" loading="lazy"><span>💻 Computer Room</span></div>
+        <div class="facility"><img src="https://images.unsplash.com/photo-1507842217343-583bb7270b66?auto=format&fit=crop&w=900&q=85" alt="School library" loading="lazy"><span>📖 Library</span></div>
+        <div class="facility"><img src="https://images.unsplash.com/photo-1526676037777-05a232554f77?auto=format&fit=crop&w=900&q=85" alt="Outdoor sports field" loading="lazy"><span>⚽ Football Field</span></div>
+        <div class="facility"><img src="https://images.unsplash.com/photo-1544620347-c4fd4a3d5957?auto=format&fit=crop&w=900&q=85" alt="School transport bus" loading="lazy"><span>🚌 School Bus</span></div>
+      </div>
+    </div></section>
+
+    <section class="testimonials"><div class="container">
+      <div class="section-head"><span class="kicker">Kind words from parents</span><h2>Families are part of our story</h2><p>Parent feedback helps us keep learning, improving and caring.</p></div>
+      <div class="reviews">
+        <article class="review"><div class="stars">★★★★★</div><p>“My child looks forward to school and comes home excited to share what was learned. The teachers are patient and supportive.”</p><strong>Mrs. Okafor</strong><small>Gwarinpa, Abuja</small></article>
+        <article class="review"><div class="stars">★★★★★</div><p>“We appreciate the attention given to each child. Communication with the school has made the learning journey reassuring.”</p><strong>Mr. Musa</strong><small>Maitama, Abuja</small></article>
+        <article class="review"><div class="stars">★★★★★</div><p>“The environment feels welcoming and my children enjoy their activities. We value the commitment of the teaching team.”</p><strong>Mrs. Bello</strong><small>Wuse 2, Abuja</small></article>
+      </div>
+    </div></section>
+
+    <section id="contact"><div class="container">
+      <div class="section-head"><span class="kicker">Come say hello</span><h2>Let’s meet at BrightPath</h2><p>We would love to welcome you for a conversation and a school visit.</p></div>
+      <div class="contact-grid">
+        <div class="contact-info"><h2>Get in touch</h2><p>Talk to our admissions team for fees, availability, transport routes and tour bookings.</p>
+          <div class="contact-line"><i>📍</i><div><b>School Address</b><span>Plot 15, 3rd Avenue, Gwarinpa, Abuja, Nigeria</span></div></div>
+          <div class="contact-line"><i>📞</i><div><b>Phone / WhatsApp</b><span><a href="tel:+2347049365202">+234 704 936 5202</a></span></div></div>
+          <div class="contact-line"><i>✉️</i><div><b>Email</b><span><a href="mailto:admissions@brightpathabuja.com">admissions@brightpathabuja.com</a></span></div></div>
+          <div class="contact-line"><i>📸</i><div><b>Instagram</b><span><a href="https://instagram.com/brightpathabuja" target="_blank" rel="noopener">@brightpathabuja</a></span></div></div>
+          <div class="contact-line"><i>🕒</i><div><b>School Hours</b><span>Monday – Friday, 7:30am – 4:00pm</span></div></div>
+          <a class="btn btn-yellow" href="https://wa.me/2347049365202?text=Hello%20BrightPath%2C%20I%20would%20like%20to%20book%20a%20school%20tour." target="_blank" rel="noopener">Book a School Tour ↗</a>
+        </div>
+        <div class="map-wrap"><iframe title="Map to BrightPath Academy in Gwarinpa Abuja" loading="lazy" referrerpolicy="no-referrer-when-downgrade" src="https://www.google.com/maps?q=Plot%2015%2C%203rd%20Avenue%2C%20Gwarinpa%2C%20Abuja%2C%20Nigeria&output=embed"></iframe></div>
+      </div>
+    </div></section>
+  </main>
+
+  <footer><div class="container">
+    <div class="footer-grid">
+      <div><a class="brand" href="#home"><span class="brand-mark">🎓</span><span>BrightPath Academy<small>WHERE BRIGHT FUTURES BEGIN</small></span></a><p>Helping every child discover their strengths, build confidence and prepare for a bright future in a caring school community.</p></div>
+      <div><h3>Quick Links</h3><div class="footer-links"><a href="#about">About Us</a><a href="#classes">Our Classes</a><a href="#admissions">Admissions</a><a href="#fees">School Fees</a><a href="#gallery">Gallery</a></div></div>
+      <div><h3>Contact</h3><div class="footer-links"><a href="tel:+2347049365202">+234 704 936 5202</a><a href="mailto:admissions@brightpathabuja.com">Admissions Email</a><a href="https://instagram.com/brightpathabuja" target="_blank" rel="noopener">@brightpathabuja</a><a href="#contact">Gwarinpa, Abuja</a></div></div>
+      <div><h3>Admissions</h3><div class="footer-links"><a href="#admissions">Apply for a Place</a><a href="#contact">Book a School Tour</a><a href="#classes">Explore Classes</a><a href="https://wa.me/2347049365202" target="_blank" rel="noopener">Chat on WhatsApp</a></div></div>
+    </div>
+    <div class="copyright">© 2026 BrightPath Academy Abuja. All rights reserved. <span style="opacity:.7">|</span> Where Bright Futures Begin.</div>
+  </div></footer>
+
+  <a class="whatsapp-float" href="https://wa.me/2347049365202?text=Hello%20BrightPath%2C%20I%20want%20admission%20for%20my%20child" target="_blank" rel="noopener" aria-label="Chat with BrightPath Academy on WhatsApp">
+    <svg viewBox="0 0 32 32" aria-hidden="true"><path d="M16.02 3C8.86 3 3.04 8.77 3.04 15.87c0 2.27.6 4.49 1.75 6.45L3 29l6.88-1.79a13.1 13.1 0 0 0 6.14 1.52h.01c7.15 0 12.97-5.78 12.97-12.88 0-3.44-1.35-6.67-3.8-9.1A12.9 12.9 0 0 0 16.02 3zm0 23.55h-.01c-1.88 0-3.72-.5-5.33-1.45l-.38-.22-4.08 1.06 1.09-3.96-.25-.4a10.67 10.67 0 0 1-1.64-5.71c0-5.88 4.79-10.66 10.68-10.66 2.85 0 5.53 1.11 7.55 3.12a10.58 10.58 0 0 1 3.13 7.54c0 5.88-4.79 10.68-10.76 10.68zm5.86-7.99c-.32-.16-1.9-.94-2.2-1.05-.3-.11-.51-.16-.73.16-.22.32-.84 1.05-1.03 1.27-.19.21-.38.24-.7.08-.32-.16-1.36-.5-2.59-1.59-.96-.85-1.61-1.9-1.8-2.22-.19-.32-.02-.49.14-.65.14-.14.32-.38.48-.57.16-.19.21-.32.32-.54.11-.22.05-.4-.03-.57-.08-.16-.73-1.75-1-2.4-.26-.63-.53-.54-.73-.55l-.62-.01c-.22 0-.57.08-.86.4-.3.32-1.13 1.1-1.13 2.68s1.16 3.11 1.32 3.33c.16.22 2.28 3.48 5.52 4.88.77.33 1.37.53 1.84.68.77.24 1.47.21 2.02.13.62-.09 1.9-.78 2.17-1.54.27-.76.27-1.41.19-1.54-.08-.13-.3-.21-.62-.37z"/></svg>
+  </a>
+
+  <script>
+    // EDIT THIS NUMBER if the school's WhatsApp contact changes. Use country code, no + or spaces.
+    const WHATSAPP_NUMBER = "2347049365202";
+    const menuToggle = document.getElementById("menuToggle");
+    const navLinks = document.getElementById("navLinks");
+    menuToggle.addEventListener("click", () => {
+      const open = navLinks.classList.toggle("open");
+      menuToggle.setAttribute("aria-expanded", String(open));
+      menuToggle.textContent = open ? "✕" : "☰";
+    });
+    navLinks.querySelectorAll("a").forEach(link => link.addEventListener("click", () => {
+      navLinks.classList.remove("open");
+      menuToggle.setAttribute("aria-expanded", "false");
+      menuToggle.textContent = "☰";
+    }));
+    function sendWhatsApp(message) {
+      const url = "https://wa.me/" + WHATSAPP_NUMBER + "?text=" + encodeURIComponent(message);
+      window.open(url, "_blank", "noopener,noreferrer");
+    }
+    function enquireClass(className, fee) {
+      sendWhatsApp("Hello BrightPath Academy, I want to enquire about admission for " + className + ". The listed fee is " + fee + ". Please share more details.");
+    }
+    document.getElementById("admissionForm").addEventListener("submit", function(event) {
+      event.preventDefault();
+      const parent = document.getElementById("parentName").value.trim();
+      const child = document.getElementById("childName").value.trim();
+      const wanted = document.getElementById("classWanted").value;
+      const phone = document.getElementById("parentPhone").value.trim();
+      const message = "BRIGHTPATH ACADEMY — ADMISSION ENQUIRY\n\nParent/Guardian: " + parent + "\nChild's Name: " + child + "\nClass Wanted: " + wanted + "\nParent Phone: " + phone + "\n\nPlease contact me with the next admission steps. Thank you.";
+      sendWhatsApp(message);
+    });
+  </script>
+</body>
+</html>
